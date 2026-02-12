@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{2d8f2b31-320e-45b9-bddd-fe6bf4f5ff54}">
+		<property name="assetPath">
+			<value>robo_explosao.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>96</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.65468749999999998</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{abd57c65-f551-4da9-800f-31a2870298ba}</destination>
+		</relationship>
+	</object>
+</objects>

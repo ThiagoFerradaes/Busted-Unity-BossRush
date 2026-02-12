@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{2c0b86ad-89f8-445e-bd40-ea66d7720253}">
+		<property name="assetPath">
+			<value>zapsplat_foley_whip_whoosh_bungee_cord_or_rope_lassoo_spin_air_001_106011.mp3</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>2.5920000000000001</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{abd57c65-f551-4da9-800f-31a2870298ba}</destination>
+		</relationship>
+	</object>
+</objects>

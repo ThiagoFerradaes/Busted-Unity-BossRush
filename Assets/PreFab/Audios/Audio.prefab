@@ -1,0 +1,662 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3964283160831587077
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4569676905976686057}
+  - component: {fileID: 2875104301359856200}
+  m_Layer: 0
+  m_Name: Audio
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4569676905976686057
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3964283160831587077}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 808.0602, y: 485.28513, z: -5.955233}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2875104301359856200
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3964283160831587077}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05344a27b85c5db46a7067282e5cce90, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tiroRifle:
+    Guid:
+      Data1: -606484050
+      Data2: 1215842917
+      Data3: 1119167389
+      Data4: -703310886
+    Path: event:/Jogador/Tiros do jogador/Tiro rifle
+  tiroPistola:
+    Guid:
+      Data1: 1229565226
+      Data2: 1114128253
+      Data3: -1369363057
+      Data4: 1252061066
+    Path: event:/Jogador/Tiros do jogador/Tiro Pistola
+  tiroEscopeta:
+    Guid:
+      Data1: -1037199927
+      Data2: 1283405606
+      Data3: 836875926
+      Data4: -1156082682
+    Path: event:/Jogador/Tiros do jogador/Tiro escopeta
+  rifleSelecionado:
+    Guid:
+      Data1: -1939522791
+      Data2: 1156379681
+      Data3: 1054860472
+      Data4: 1807002010
+    Path: event:/Jogador/Tiros do jogador/Escolhendo o rifle
+  escopetaSelecionada:
+    Guid:
+      Data1: -400149318
+      Data2: 1334576394
+      Data3: -19961208
+      Data4: 1156112748
+    Path: event:/Jogador/Tiros do jogador/Escolhendo a escopeta
+  pistolaSelecionada:
+    Guid:
+      Data1: 162298123
+      Data2: 1292720053
+      Data3: 1643158711
+      Data4: -197143467
+    Path: event:/Jogador/Tiros do jogador/Escolhendo a pistola
+  somChapeuDano:
+    Guid:
+      Data1: 133745745
+      Data2: 1222236058
+      Data3: -1901460071
+      Data4: 7782103
+    Path: event:/Jogador/Habilidades do jogador/H - Dano/Boomerang Hit
+  somChapeuIndo:
+    Guid:
+      Data1: -1933356438
+      Data2: 1196613296
+      Data3: -1949720151
+      Data4: 24331801
+    Path: event:/Jogador/Habilidades do jogador/H - Dano/Boomerang Indo
+  somDeAlgoCaindo:
+    Guid:
+      Data1: -1386282114
+      Data2: 1106902728
+      Data3: -655998276
+      Data4: 1882938794
+    Path: "event:/Sons gen\xE9ricos/Som de queda"
+  somDasTachinhas:
+    Guid:
+      Data1: 1456429667
+      Data2: 1125696818
+      Data3: 966705540
+      Data4: -1665644256
+    Path: event:/Jogador/Habilidades do jogador/H - Dano/Tachinhas
+  somDaExplosaoDesarme:
+    Guid:
+      Data1: 827001511
+      Data2: 1191185676
+      Data3: -1074435162
+      Data4: -278430356
+    Path: "event:/Jogador/Habilidades do jogador/H - Dano/Bomba el\xE9trica"
+  somDaHabilidadeBoostVelocidade:
+    Guid:
+      Data1: -1435424244
+      Data2: 1281736155
+      Data3: 1918291632
+      Data4: -2102002980
+    Path: event:/Jogador/Habilidades do jogador/H - Boosts/Boost velocidade
+  somDaHabilidadeDistanciaMaxima:
+    Guid:
+      Data1: -1782491976
+      Data2: 1143567537
+      Data3: -558457692
+      Data4: -1093026876
+    Path: event:/Jogador/Habilidades do jogador/H - Boosts/Boost distancia
+  somDaBombaDroneExplodindo:
+    Guid:
+      Data1: -1568086771
+      Data2: 1090715000
+      Data3: -1774073955
+      Data4: 1361348890
+    Path: "event:/Sons gen\xE9ricos/Explos\xE3o gen\xE9rica"
+  somDeCura:
+    Guid:
+      Data1: 1605683380
+      Data2: 1129737830
+      Data3: -652529514
+      Data4: -1495070801
+    Path: event:/Jogador/Habilidades do jogador/H- Suporte/Cura
+  somDoPosteSendoColocado:
+    Guid:
+      Data1: 1322487400
+      Data2: 1217494846
+      Data3: 980374184
+      Data4: 516271968
+    Path: event:/Jogador/Habilidades do jogador/H- Suporte/Poste sendo colocado
+  somDaParedeSendoColocada:
+    Guid:
+      Data1: 2094769160
+      Data2: 1130739316
+      Data3: -1929871719
+      Data4: 1012216079
+    Path: event:/Jogador/Habilidades do jogador/H- Suporte/Parede sendo colocada
+  somDoDanoNaParede:
+    Guid:
+      Data1: -1625525634
+      Data2: 1258422486
+      Data3: 1973939082
+      Data4: -1722600245
+    Path: event:/Jogador/Habilidades do jogador/H- Suporte/Parede tomando hit
+  somDaParedeQuebrando:
+    Guid:
+      Data1: 648346639
+      Data2: 1293852602
+      Data3: -2053101183
+      Data4: 1409372559
+    Path: event:/Jogador/Habilidades do jogador/H- Suporte/Parede quebrando
+  somDoJogadorLevandoDanoNaVida:
+    Guid:
+      Data1: -146048540
+      Data2: 1220429301
+      Data3: 876387231
+      Data4: 19829664
+    Path: "event:/Sons gen\xE9ricos/Dano Um"
+  somDoJogadorLevandoDanoNoEscudo:
+    Guid:
+      Data1: 84348827
+      Data2: 1095915889
+      Data3: -1865235567
+      Data4: -1355870699
+    Path: "event:/Sons gen\xE9ricos/Dano tr\xEAs"
+  somDoJogadorRecebendoEscudo:
+    Guid:
+      Data1: 708172851
+      Data2: 1196546255
+      Data3: -584744043
+      Data4: 357444774
+    Path: event:/Jogador/Habilidades do jogador/H- Suporte/Escudo Ativando
+  somDoJogadorQuebrandoOEscudo:
+    Guid:
+      Data1: -1612128461
+      Data2: 1084161085
+      Data3: -121635934
+      Data4: -629015857
+    Path: event:/Jogador/Habilidades do jogador/H- Suporte/Escudo Quebrando
+  somDoInimigoLevandoDanoNaVida:
+    Guid:
+      Data1: -146048540
+      Data2: 1220429301
+      Data3: 876387231
+      Data4: 19829664
+    Path: "event:/Sons gen\xE9ricos/Dano Um"
+  somDoInimigoLevandoDanoNoEscudo:
+    Guid:
+      Data1: -477829266
+      Data2: 1266281298
+      Data3: 1266194822
+      Data4: 355611321
+    Path: "event:/Sons gen\xE9ricos/Dano Dois"
+  somDeIdaDoFoguete:
+    Guid:
+      Data1: -1788751111
+      Data2: 1149765547
+      Data3: 942471091
+      Data4: -566301657
+    Path: "event:/Jogador/Supremos do jogador/Lan\xE7amento do foguete"
+  somDoFogueteExplodindo:
+    Guid:
+      Data1: -406624903
+      Data2: 1300266237
+      Data3: 618260924
+      Data4: -1442101991
+    Path: "event:/Jogador/Supremos do jogador/Explos\xE3o do foguete"
+  somDoTiroMetralha:
+    Guid:
+      Data1: 1716967831
+      Data2: 1253267430
+      Data3: -359094910
+      Data4: 1833040718
+    Path: event:/Jogador/Supremos do jogador/Tiro unico da metralhadora
+  somTempestadeEletrica:
+    Guid:
+      Data1: -757787340
+      Data2: 1294956998
+      Data3: -379459160
+      Data4: 1246689604
+    Path: "event:/Jogador/Supremos do jogador/Tempestade El\xE9trica"
+  somTiroRobo:
+    Guid:
+      Data1: -444325727
+      Data2: 1290479852
+      Data3: -681746791
+      Data4: -245009373
+    Path: event:/Jogador/Supremos do jogador/Tiro do robo
+  somColocandoRobo:
+    Guid:
+      Data1: -865139287
+      Data2: 1115802695
+      Data3: -861754177
+      Data4: 276812064
+    Path: event:/Jogador/Supremos do jogador/Posicioinamento do robo
+  somDoCalor:
+    Guid:
+      Data1: 110967944
+      Data2: 1263872538
+      Data3: -1925334136
+      Data4: 106617819
+    Path: event:/Jogador/Supremos do jogador/Calor de Matar
+  somDoRadiadorCaindo:
+    Guid:
+      Data1: -1386282114
+      Data2: 1106902728
+      Data3: -655998276
+      Data4: 1882938794
+    Path: "event:/Sons gen\xE9ricos/Som de queda"
+  somDoRadiadorFincandoNoChao:
+    Guid:
+      Data1: 520627517
+      Data2: 1250902272
+      Data3: -99692888
+      Data4: -1464417545
+    Path: event:/Jogador/Supremos do jogador/Impacto do radiador
+  somDoImpactoDaSucata:
+    Guid:
+      Data1: -771166292
+      Data2: 1312992370
+      Data3: -646063961
+      Data4: -24281480
+    Path: event:/Jogador/Supremos do jogador/Impacto da sucata
+  somRecebendoEscudo:
+    Guid:
+      Data1: -1075304259
+      Data2: 1091922809
+      Data3: -1127834731
+      Data4: -65638273
+    Path: event:/Bullseye/Recebendo escudo
+  somPuloBullseye:
+    Guid:
+      Data1: -643575451
+      Data2: 1304860092
+      Data3: -1557963341
+      Data4: -1930327633
+    Path: event:/Bullseye/Estado Assalto/Pulo
+  somImpactoDoPuloBullseye:
+    Guid:
+      Data1: -1325166140
+      Data2: 1312772223
+      Data3: -1234658684
+      Data4: 1483916489
+    Path: event:/Bullseye/Estado Assalto/Impacto do Pulo
+  somJogandoAPedraBullseye:
+    Guid:
+      Data1: -1440029448
+      Data2: 1197867616
+      Data3: -169207913
+      Data4: 1840894743
+    Path: event:/Bullseye/Estado Assalto/Jogar pedra
+  somImpactoPedraBullseye:
+    Guid:
+      Data1: 1145705365
+      Data2: 1081457370
+      Data3: 939884446
+      Data4: 1981836899
+    Path: event:/Bullseye/Estado Assalto/Impacto da pedra
+  somChifrada:
+    Guid:
+      Data1: 1055049294
+      Data2: 1082457356
+      Data3: -2136543305
+      Data4: -215154814
+    Path: event:/Bullseye/Estado Assalto/Dash
+  somImpactoPisada:
+    Guid:
+      Data1: 1226557716
+      Data2: 1154124187
+      Data3: 1438314172
+      Data4: 1462478580
+    Path: event:/Bullseye/Estado Assalto/Pisada
+  somUrro:
+    Guid:
+      Data1: -99742165
+      Data2: 1323286355
+      Data3: 875984788
+      Data4: 1799001079
+    Path: event:/Bullseye/Estado Urro/Urro
+  somSaqueadorMorrendo:
+    Guid:
+      Data1: -442024464
+      Data2: 1109758520
+      Data3: 1373072786
+      Data4: -1975049862
+    Path: event:/Bullseye/Estado Urro/Saaqueadores/Saqueador Morrendo
+  somSaqueadorExplodindo:
+    Guid:
+      Data1: -1013166980
+      Data2: 1104242358
+      Data3: -143529828
+      Data4: 1325041382
+    Path: event:/Bullseye/Estado Urro/Saaqueadores/Saqueador Explodindo
+  somLaser:
+    Guid:
+      Data1: 1492589964
+      Data2: 1280300088
+      Data3: -166756212
+      Data4: 2086942128
+    Path: event:/Bullseye/Estado Urro/Laser
+  somOndaTerremoto:
+    Guid:
+      Data1: -310730291
+      Data2: 1242573684
+      Data3: 1281131193
+      Data4: -13202404
+    Path: event:/Bullseye/Estado Urro/Terremoto
+  somAvalancheCaindo:
+    Guid:
+      Data1: 847576148
+      Data2: 1193139491
+      Data3: 1088758424
+      Data4: 1633814740
+    Path: event:/Bullseye/Estado Urro/MeteoroCaindo
+  somImpactoAvalanche:
+    Guid:
+      Data1: -1976330662
+      Data2: 1335768803
+      Data3: 1191368125
+      Data4: -1530975045
+    Path: event:/Bullseye/Estado Urro/MeteoroImpacto
+  somBullseyePassivaVapor:
+    Guid:
+      Data1: -1075304259
+      Data2: 1091922809
+      Data3: -1127834731
+      Data4: -65638273
+    Path: event:/Bullseye/Recebendo escudo
+  somSaqueadorNascendo:
+    Guid:
+      Data1: -40897782
+      Data2: 1139607955
+      Data3: -1504008552
+      Data4: -724560004
+    Path: event:/Bullseye/Estado Urro/Saaqueadores/SaqueadorSurgindo
+  somBonesTiroMetralhadora:
+    Guid:
+      Data1: 1423035116
+      Data2: 1230559757
+      Data3: 2038412165
+      Data4: 1524413596
+    Path: event:/Bones/TiroMetralhadora
+  somBonesRecebendoEscudo:
+    Guid:
+      Data1: 1876675592
+      Data2: 1142024562
+      Data3: 1693525677
+      Data4: -1889170336
+    Path: event:/Bones/Bones Roar
+  somBombaEscudoIndoBones:
+    Guid:
+      Data1: 776949229
+      Data2: 1164724196
+      Data3: -2027705196
+      Data4: -1437139832
+    Path: event:/Bones/Throw Bomb
+  somBombaEscudoExplodindo:
+    Guid:
+      Data1: -1062434351
+      Data2: 1311498437
+      Data3: -281148495
+      Data4: -310647089
+    Path: event:/Bones/Throns
+  somCuspida:
+    Guid:
+      Data1: -1194651263
+      Data2: 1205774207
+      Data3: -1548459856
+      Data4: 1336435174
+    Path: event:/Bones/Cuspe
+  somImpactoCuspida:
+    Guid:
+      Data1: -1330854490
+      Data2: 1135330954
+      Data3: 229698216
+      Data4: -707582348
+    Path: event:/Bones/Impacto Cuspida
+  somEntrandoNaTerra:
+    Guid:
+      Data1: -715043952
+      Data2: 1154325530
+      Data3: -284135530
+      Data4: 712516039
+    Path: event:/Bones/Entrando na terra
+  somSaindoDaTerra:
+    Guid:
+      Data1: -1327268627
+      Data2: 1241017526
+      Data3: -109447771
+      Data4: 1042477514
+    Path: event:/Bones/Saindo da terra
+  somEspeto:
+    Guid:
+      Data1: -1504888768
+      Data2: 1303161007
+      Data3: 1070409398
+      Data4: -1413899467
+    Path: event:/Bones/Espeto
+  somAviso:
+    Guid:
+      Data1: -24581543
+      Data2: 1143827398
+      Data3: -1404851054
+      Data4: 864499978
+    Path: event:/Bones/Warning
+  somTerremoto:
+    Guid:
+      Data1: 519495680
+      Data2: 1098790979
+      Data3: 1776807076
+      Data4: -246566059
+    Path: event:/Bones/Terrremoto
+  somAtirarPedra:
+    Guid:
+      Data1: -1660031019
+      Data2: 1090170668
+      Data3: 72589245
+      Data4: -1020761181
+    Path: event:/Bones/JogarPedra
+  somAtordoado:
+    Guid:
+      Data1: 1768564345
+      Data2: 1075950156
+      Data3: 1728835734
+      Data4: -1385694221
+    Path: event:/Bones/Dizzy2
+  musicaMenu:
+    Guid:
+      Data1: -1065608387
+      Data2: 1262791796
+      Data3: 147886782
+      Data4: 1239624206
+    Path: event:/Music/Musica Juaj Menu 2
+  musicaTutorial:
+    Guid:
+      Data1: 159635716
+      Data2: 1175331331
+      Data3: -475350872
+      Data4: 234763604
+    Path: event:/Music/Musica Tutorial
+  musicaCapUm:
+    Guid:
+      Data1: -1600352176
+      Data2: 1222892130
+      Data3: -8954706
+      Data4: 565721774
+    Path: event:/Music/Musica Capitulo 1
+  musicaCapDois:
+    Guid:
+      Data1: 419044634
+      Data2: 1245154162
+      Data3: 2022028177
+      Data4: 20053981
+    Path: event:/Music/Musica Capitul 2
+  mudicaCapTres:
+    Guid:
+      Data1: 918720358
+      Data2: 1299867262
+      Data3: -57806149
+      Data4: -1120236014
+    Path: event:/Music/Musica Capitulo 3
+  musicaQuadrinhos:
+    Guid:
+      Data1: 340707533
+      Data2: 1334959952
+      Data3: 1789726353
+      Data4: 1829208626
+    Path: event:/Music/Musica Quadrinhos
+  musicaMorte:
+    Guid:
+      Data1: -864607547
+      Data2: 1185128366
+      Data3: 907092906
+      Data4: -2768907
+    Path: event:/Music/MusicaMorte
+  somMedalhaRodando:
+    Guid:
+      Data1: 1254868963
+      Data2: 1076223680
+      Data3: -763156298
+      Data4: -228836775
+    Path: "event:/Sons gen\xE9ricos/Medal Spinning"
+  somMedalhaImpacto:
+    Guid:
+      Data1: 1539995333
+      Data2: 1219704069
+      Data3: 1309200830
+      Data4: 959608873
+    Path: "event:/Sons gen\xE9ricos/Impacto da Medalha"
+  somCadeadoAbrindo:
+    Guid:
+      Data1: -1737394397
+      Data2: 1331149629
+      Data3: 304638082
+      Data4: 758979028
+    Path: "event:/Sons gen\xE9ricos/Cadeado Abrindo"
+  somUIMouseOverButton:
+    Guid:
+      Data1: 1123400866
+      Data2: 1154254079
+      Data3: 1488450976
+      Data4: -1193850824
+    Path: event:/UI/MouseOver
+  somUIMouseClick:
+    Guid:
+      Data1: 671385468
+      Data2: 1164217245
+      Data3: -2094639209
+      Data4: -106327725
+    Path: event:/UI/MouseClick
+  somUIMouseOverButtonPers:
+    Guid:
+      Data1: -1530372118
+      Data2: 1240845760
+      Data3: -680352605
+      Data4: -677232114
+    Path: event:/UI/MouseOverPers
+  somUIMouseClickPers:
+    Guid:
+      Data1: -1647155264
+      Data2: 1209107197
+      Data3: -517602625
+      Data4: -445520048
+    Path: event:/UI/MouseClickPers
+  somUIMouseOverButtonHab:
+    Guid:
+      Data1: -1902036560
+      Data2: 1242776012
+      Data3: 1762177924
+      Data4: 1965533788
+    Path: event:/UI/MouseOverPersHab
+  somUIMouseClickHab:
+    Guid:
+      Data1: -912729790
+      Data2: 1111669148
+      Data3: -1247451002
+      Data4: 913111786
+    Path: event:/UI/MouseClickHab
+  somUIDosCapitulos:
+    Guid:
+      Data1: -1475038124
+      Data2: 1340567841
+      Data3: 1548085907
+      Data4: 1382505376
+    Path: event:/UI/CapitulosEntrando
+  somUINumeroUm:
+    Guid:
+      Data1: -381163449
+      Data2: 1231770805
+      Data3: 134862731
+      Data4: 450725244
+    Path: "event:/Sons gen\xE9ricos/ContagemUm"
+  somUINumeroDois:
+    Guid:
+      Data1: 1409252988
+      Data2: 1303738833
+      Data3: 488654474
+      Data4: 1884820111
+    Path: "event:/Sons gen\xE9ricos/ContagemDois"
+  somUINumeroTres:
+    Guid:
+      Data1: -145702319
+      Data2: 1323650555
+      Data3: 1090909323
+      Data4: 1305090440
+    Path: "event:/Sons gen\xE9ricos/ContagemTres"
+  somUIPaginaPassando:
+    Guid:
+      Data1: -495162600
+      Data2: 1241325654
+      Data3: -1677138553
+      Data4: 1051578043
+    Path: "event:/Sons gen\xE9ricos/Pagina"
+  somUIEnter:
+    Guid:
+      Data1: 339415635
+      Data2: 1234873193
+      Data3: -384354123
+      Data4: -2128229113
+    Path: "event:/Sons gen\xE9ricos/Enter"
+  somUIHabilidadePronta:
+    Guid:
+      Data1: -1618002565
+      Data2: 1252821509
+      Data3: -1344882304
+      Data4: -148576851
+    Path: "event:/Sons gen\xE9ricos/SkillReady"
+  somUISupremoPronto:
+    Guid:
+      Data1: 859899499
+      Data2: 1226505007
+      Data3: -961133377
+      Data4: 34769581
+    Path: "event:/Sons gen\xE9ricos/BurstReady"

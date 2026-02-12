@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{63235492-3f84-4040-b004-da886eaa6759}">
+		<property name="assetPath">
+			<value>615503__entagon__ripping-and-tearing-of-cardboard-1.mp3</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>32</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.9079999999999999</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{abd57c65-f551-4da9-800f-31a2870298ba}</destination>
+		</relationship>
+	</object>
+</objects>

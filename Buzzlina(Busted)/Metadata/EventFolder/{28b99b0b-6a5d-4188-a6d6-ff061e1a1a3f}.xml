@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="EventFolder" id="{28b99b0b-6a5d-4188-a6d6-ff061e1a1a3f}">
+		<property name="name">
+			<value>Estado Assalto</value>
+		</property>
+		<relationship name="folder">
+			<destination>{256341af-fedc-4ae5-8376-06b6b8051570}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{ee8b7d83-cd34-47e2-bb81-22463f9e0eea}">
+		<property name="assetPath">
+			<value>527478__soundsofth__434939__soundsofth__keikoku-warning-signal-science-fiction-sf.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>9.6024036281179139</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{abd57c65-f551-4da9-800f-31a2870298ba}</destination>
+		</relationship>
+	</object>
+</objects>

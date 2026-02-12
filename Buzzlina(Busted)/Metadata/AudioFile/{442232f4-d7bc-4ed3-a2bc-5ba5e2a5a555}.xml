@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{442232f4-d7bc-4ed3-a2bc-5ba5e2a5a555}">
+		<property name="assetPath">
+			<value>step2.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.67516666666666669</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{abd57c65-f551-4da9-800f-31a2870298ba}</destination>
+		</relationship>
+	</object>
+</objects>

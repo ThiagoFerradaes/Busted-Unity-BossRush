@@ -1,0 +1,1350 @@
+fileFormatVersion: 2
+guid: b4a0a14967f883b42ae67aafe84f5903
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 919
+        width: 118
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac725f5902afa694d8a986eaefc5bf95
+      internalID: -56737931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_1
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 918
+        width: 118
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1bef84f7f9c18d4cb5bdbc14b5b9b19
+      internalID: -126347120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_2
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 916
+        width: 118
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b646ec1340a6cda4580ba2b493577743
+      internalID: 42636507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_3
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 914
+        width: 123
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11b0be7a5196b1f4c882f3bbce3982d1
+      internalID: 1828847928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_4
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 913
+        width: 118
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7deaa96992f976c4db755a4354074633
+      internalID: 723597182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_5
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 911
+        width: 118
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 657a03e411f55fc44946f170d50a1aab
+      internalID: 338368758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_6
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 909
+        width: 118
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac7709387e0e5f049b958cf2c0fa8590
+      internalID: -278256268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_7
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 908
+        width: 118
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 899063a500d54a0428ec7287a18b32ce
+      internalID: 1570066952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_8
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 906
+        width: 118
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fd4e2d4b4c05a54b8043175f51006cc
+      internalID: -1198914259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_9
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 904
+        width: 118
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf491c88dd628a442b969ba20ce1f415
+      internalID: -1219682072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_10
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 903
+        width: 118
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e80a53ab7f010a44a839705993238d55
+      internalID: -1178113374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_11
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 704
+        width: 118
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fff611885082ebd459232040b3db573c
+      internalID: -1326620972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_12
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 702
+        width: 118
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a91a510744127d4eb948c9fc70303db
+      internalID: 173148908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_13
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 700
+        width: 118
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4112e8d94125b74b85088382a8a9d1b
+      internalID: -1742039773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_14
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 699
+        width: 118
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: faa2cc715d7fd094c88db4cb77d09d1f
+      internalID: -2138289795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_15
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 697
+        width: 118
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4046167999596354d8844b02acecd915
+      internalID: -1403042754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_16
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 695
+        width: 118
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd1e139bd91a0194a876a45adc056edd
+      internalID: -1131366970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_17
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 694
+        width: 118
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f87f810fce0a79f498b28fdc31e54de4
+      internalID: 1015750001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_18
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 692
+        width: 118
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5432a569531460e43ab4a708ce465e00
+      internalID: -1503796681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_19
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 690
+        width: 118
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b83c0dce87d0af428f058e2e59d6287
+      internalID: 2170592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_20
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 689
+        width: 118
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f3362501430b5143be0976e870d2626
+      internalID: -184697185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_21
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 687
+        width: 118
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fea8bb47dc4394446b6681d76536cbcb
+      internalID: -2041368842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_22
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 486
+        width: 118
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7f939228d1cea941a41ac193b67f083
+      internalID: 373712980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_23
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 485
+        width: 118
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b0992f426d147940b99bda4af6b6ebf
+      internalID: 812701757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_24
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 483
+        width: 118
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 970547d5db572164b84eb6c98880b37d
+      internalID: -342626273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_25
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 481
+        width: 118
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1b99cab6bd1e4649b6b88b392d6dbeb
+      internalID: -833047290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_26
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 480
+        width: 118
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41a764e6c2c7f4f4285c24b0006c9b6b
+      internalID: 465335810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_27
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 478
+        width: 118
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6c7d4f3afc72b0468b3f876b37e4c52
+      internalID: 1536146598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_28
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 476
+        width: 118
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82d07f3165bd246489db7c7ef2cf3dd2
+      internalID: 806964713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_29
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 475
+        width: 118
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3225d8712f93f284c82e56a28183bfbd
+      internalID: -288757375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_30
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 473
+        width: 118
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f033e8a1b9dbc9948a25ea1804543d8d
+      internalID: 1435198032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_31
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 471
+        width: 118
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be0197a24ed85f749bc5e068823d1915
+      internalID: -348493674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_32
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 470
+        width: 118
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a466aa3ebef9b94d96a3816ce575632
+      internalID: -1806600448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_33
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 269
+        width: 118
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62ce743c38f92d143a9530e2569ef38e
+      internalID: -1888834617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_34
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 267
+        width: 118
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d3d941b1e25a6a43be7edff585a0c70
+      internalID: -375260037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_35
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 266
+        width: 118
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d75e89e199c61464ab3b520604a699c5
+      internalID: 1896402930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_36
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 264
+        width: 118
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2c62941d14264c47abbde3ee3174ad6
+      internalID: 757347001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_37
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 262
+        width: 118
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c4cba4ef859f8c428b34dc9f7f39ac0
+      internalID: 886589873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_38
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 261
+        width: 118
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2974da51c759fc42bc4a3802dc61b76
+      internalID: 1184858810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_39
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 259
+        width: 118
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d5fd3a630b69b2429961fa1ba274a17
+      internalID: 1340298250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_40
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 257
+        width: 118
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 057c4847f94b2dd4bbd5d25cf39c2787
+      internalID: 1886197287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_41
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 256
+        width: 118
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a67781c460bed347895e53caadd316e
+      internalID: 1697713003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_42
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 254
+        width: 118
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65e5a5a780cedec4fb4b9764ce4554e3
+      internalID: 567956481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_43
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 252
+        width: 118
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26b8aa044b2f914468f939b4a0968e2e
+      internalID: -1559487046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_44
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 51
+        width: 118
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bc1618e4fb288b4ba6e3274d9c41768
+      internalID: 736241829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_45
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 50
+        width: 118
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25e65ac49840c1744926c0cc92bb859c
+      internalID: 592331934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_46
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 48
+        width: 118
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d001e700337391469cba53c9a845273
+      internalID: 2035220265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_47
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 46
+        width: 118
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8522b487c1ef835458aa83327b0fe7b3
+      internalID: -1094878870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_48
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 45
+        width: 118
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80f561126d6e1af4e90bb90b85242c86
+      internalID: -724363392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_49
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 43
+        width: 118
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b7107750871c014283113340c89a206
+      internalID: -757510359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_50
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 41
+        width: 118
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b2e80116568d8b4394b0c437075bc4e
+      internalID: -1363125749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_51
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 40
+        width: 118
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8547ef436f084443898bd7ebe029c07
+      internalID: 244380609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_52
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 38
+        width: 118
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d85f3c63c00701848af55d7b64c95cb0
+      internalID: -973897101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_53
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 36
+        width: 118
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42315431e6041434e88735957db23fe5
+      internalID: 2146129691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: botoes cinzas de pontos de status_54
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 36
+        width: 118
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acedac56796231e4c9e943045ed4ca1c
+      internalID: 46929676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: dbc4e23dfa538bf4b9eb3fa9314e91ed
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      botoes cinzas de pontos de status_0: -56737931
+      botoes cinzas de pontos de status_1: -126347120
+      botoes cinzas de pontos de status_10: -1178113374
+      botoes cinzas de pontos de status_11: -1326620972
+      botoes cinzas de pontos de status_12: 173148908
+      botoes cinzas de pontos de status_13: -1742039773
+      botoes cinzas de pontos de status_14: -2138289795
+      botoes cinzas de pontos de status_15: -1403042754
+      botoes cinzas de pontos de status_16: -1131366970
+      botoes cinzas de pontos de status_17: 1015750001
+      botoes cinzas de pontos de status_18: -1503796681
+      botoes cinzas de pontos de status_19: 2170592
+      botoes cinzas de pontos de status_2: 42636507
+      botoes cinzas de pontos de status_20: -184697185
+      botoes cinzas de pontos de status_21: -2041368842
+      botoes cinzas de pontos de status_22: 373712980
+      botoes cinzas de pontos de status_23: 812701757
+      botoes cinzas de pontos de status_24: -342626273
+      botoes cinzas de pontos de status_25: -833047290
+      botoes cinzas de pontos de status_26: 465335810
+      botoes cinzas de pontos de status_27: 1536146598
+      botoes cinzas de pontos de status_28: 806964713
+      botoes cinzas de pontos de status_29: -288757375
+      botoes cinzas de pontos de status_3: 1828847928
+      botoes cinzas de pontos de status_30: 1435198032
+      botoes cinzas de pontos de status_31: -348493674
+      botoes cinzas de pontos de status_32: -1806600448
+      botoes cinzas de pontos de status_33: -1888834617
+      botoes cinzas de pontos de status_34: -375260037
+      botoes cinzas de pontos de status_35: 1896402930
+      botoes cinzas de pontos de status_36: 757347001
+      botoes cinzas de pontos de status_37: 886589873
+      botoes cinzas de pontos de status_38: 1184858810
+      botoes cinzas de pontos de status_39: 1340298250
+      botoes cinzas de pontos de status_4: 723597182
+      botoes cinzas de pontos de status_40: 1886197287
+      botoes cinzas de pontos de status_41: 1697713003
+      botoes cinzas de pontos de status_42: 567956481
+      botoes cinzas de pontos de status_43: -1559487046
+      botoes cinzas de pontos de status_44: 736241829
+      botoes cinzas de pontos de status_45: 592331934
+      botoes cinzas de pontos de status_46: 2035220265
+      botoes cinzas de pontos de status_47: -1094878870
+      botoes cinzas de pontos de status_48: -724363392
+      botoes cinzas de pontos de status_49: -757510359
+      botoes cinzas de pontos de status_5: 338368758
+      botoes cinzas de pontos de status_50: -1363125749
+      botoes cinzas de pontos de status_51: 244380609
+      botoes cinzas de pontos de status_52: -973897101
+      botoes cinzas de pontos de status_53: 2146129691
+      botoes cinzas de pontos de status_54: 46929676
+      botoes cinzas de pontos de status_6: -278256268
+      botoes cinzas de pontos de status_7: 1570066952
+      botoes cinzas de pontos de status_8: -1198914259
+      botoes cinzas de pontos de status_9: -1219682072
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

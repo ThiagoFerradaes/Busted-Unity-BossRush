@@ -1,0 +1,2851 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8756642548925212615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Supremos do jogador/Impacto do radiador
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Supremos do jogador/Impacto do radiador
+  Guid:
+    Data1: 520627517
+    Data2: 1250902272
+    Data3: -99692888
+    Data4: -1464417545
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-8555148030936010059
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bones/Espeto
+  m_EditorClassIdentifier: 
+  Path: event:/Bones/Espeto
+  Guid:
+    Data1: -1504888768
+    Data2: 1303161007
+    Data3: 1070409398
+    Data4: -1413899467
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-8238142916703286436
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/Cadeado Abrindo"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/Cadeado Abrindo"
+  Guid:
+    Data1: -1737394397
+    Data2: 1331149629
+    Data3: 304638082
+    Data4: 758979028
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-8056849063309978411
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Urro/Saaqueadores/Saqueador Explodindo
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Urro/Saaqueadores/Saqueador Explodindo
+  Guid:
+    Data1: -1013166980
+    Data2: 1104242358
+    Data3: -143529828
+    Data4: 1325041382
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-7792480152416754627
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/Explos\xE3o gen\xE9rica"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/Explos\xE3o gen\xE9rica"
+  Guid:
+    Data1: -1568086771
+    Data2: 1090715000
+    Data3: -1774073955
+    Data4: 1361348890
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-7653667673444206328
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bones/TiroMetralhadora
+  m_EditorClassIdentifier: 
+  Path: event:/Bones/TiroMetralhadora
+  Guid:
+    Data1: 1423035116
+    Data2: 1230559757
+    Data3: 2038412165
+    Data4: 1524413596
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 625
+--- !u!114 &-7614931488068252635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Tiros do jogador/Tiro escopeta
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Tiros do jogador/Tiro escopeta
+  Guid:
+    Data1: -1037199927
+    Data2: 1283405606
+    Data3: 836875926
+    Data4: -1156082682
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-7512490542450927769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Habilidades do jogador/H- Suporte/Escudo Ativando
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Habilidades do jogador/H- Suporte/Escudo Ativando
+  Guid:
+    Data1: 708172851
+    Data2: 1196546255
+    Data3: -584744043
+    Data4: 357444774
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-7479900062846661131
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Urro/Saaqueadores/SaqueadorSurgindo
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Urro/Saaqueadores/SaqueadorSurgindo
+  Guid:
+    Data1: -40897782
+    Data2: 1139607955
+    Data3: -1504008552
+    Data4: -724560004
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-7296105840259236873
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Urro/Bullseye Grito
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Urro/Bullseye Grito
+  Guid:
+    Data1: -1457302175
+    Data2: 1130248669
+    Data3: -1374539883
+    Data4: -818144965
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1235
+--- !u!114 &-7046867732518420976
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/SkillReady"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/SkillReady"
+  Guid:
+    Data1: -1618002565
+    Data2: 1252821509
+    Data3: -1344882304
+    Data4: -148576851
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-6958958793655563687
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bones/Throw Bomb
+  m_EditorClassIdentifier: 
+  Path: event:/Bones/Throw Bomb
+  Guid:
+    Data1: 776949229
+    Data2: 1164724196
+    Data3: -2027705196
+    Data4: -1437139832
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-6909029529373650586
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bones/JogarPedra
+  m_EditorClassIdentifier: 
+  Path: event:/Bones/JogarPedra
+  Guid:
+    Data1: -1660031019
+    Data2: 1090170668
+    Data3: 72589245
+    Data4: -1020761181
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-6775263216726099848
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/Helice"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/Helice"
+  Guid:
+    Data1: -1057349668
+    Data2: 1121304055
+    Data3: 1201177516
+    Data4: 1031120273
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-6640102034613703401
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bones/Impacto Cuspida
+  m_EditorClassIdentifier: 
+  Path: event:/Bones/Impacto Cuspida
+  Guid:
+    Data1: -1330854490
+    Data2: 1135330954
+    Data3: 229698216
+    Data4: -707582348
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-6528586972660186180
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/Musica Capitulo 3
+  m_EditorClassIdentifier: 
+  Path: event:/Music/Musica Capitulo 3
+  Guid:
+    Data1: 918720358
+    Data2: 1299867262
+    Data3: -57806149
+    Data4: -1120236014
+  Banks:
+  - {fileID: 9041943816435315375}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 76367
+--- !u!114 &-6370287868815360406
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/BurstReady"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/BurstReady"
+  Guid:
+    Data1: 859899499
+    Data2: 1226505007
+    Data3: -961133377
+    Data4: 34769581
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-6118194186240592421
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Supremos do jogador/Tiro unico da metralhadora
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Supremos do jogador/Tiro unico da metralhadora
+  Guid:
+    Data1: 1716967831
+    Data2: 1253267430
+    Data3: -359094910
+    Data4: 1833040718
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-6061047094222541287
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bones/Saindo da terra
+  m_EditorClassIdentifier: 
+  Path: event:/Bones/Saindo da terra
+  Guid:
+    Data1: -1327268627
+    Data2: 1241017526
+    Data3: -109447771
+    Data4: 1042477514
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-5922668525479816488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/MouseOver
+  m_EditorClassIdentifier: 
+  Path: event:/UI/MouseOver
+  Guid:
+    Data1: 1123400866
+    Data2: 1154254079
+    Data3: 1488450976
+    Data4: -1193850824
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-5831875675974670346
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Urro/Terremoto
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Urro/Terremoto
+  Guid:
+    Data1: -310730291
+    Data2: 1242573684
+    Data3: 1281131193
+    Data4: -13202404
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-5758354211180454841
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/Musica Tutorial
+  m_EditorClassIdentifier: 
+  Path: event:/Music/Musica Tutorial
+  Guid:
+    Data1: 159635716
+    Data2: 1175331331
+    Data3: -475350872
+    Data4: 234763604
+  Banks:
+  - {fileID: 9041943816435315375}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 96806
+--- !u!114 &-5735820280184378188
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Habilidades do jogador/H- Suporte/Escudo Quebrando
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Habilidades do jogador/H- Suporte/Escudo Quebrando
+  Guid:
+    Data1: -1612128461
+    Data2: 1084161085
+    Data3: -121635934
+    Data4: -629015857
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-5249102907538563195
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Habilidades do jogador/H - Dano/Tachinhas
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Habilidades do jogador/H - Dano/Tachinhas
+  Guid:
+    Data1: 1456429667
+    Data2: 1125696818
+    Data3: 966705540
+    Data4: -1665644256
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-5199218421421025496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/Enter"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/Enter"
+  Guid:
+    Data1: 339415635
+    Data2: 1234873193
+    Data3: -384354123
+    Data4: -2128229113
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-4785481058836571483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/Musica Capitul 2
+  m_EditorClassIdentifier: 
+  Path: event:/Music/Musica Capitul 2
+  Guid:
+    Data1: 419044634
+    Data2: 1245154162
+    Data3: 2022028177
+    Data4: 20053981
+  Banks:
+  - {fileID: 9041943816435315375}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 151588
+--- !u!114 &-4451932792803024416
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bones/Warning
+  m_EditorClassIdentifier: 
+  Path: event:/Bones/Warning
+  Guid:
+    Data1: -24581543
+    Data2: 1143827398
+    Data3: -1404851054
+    Data4: 864499978
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-4308645834006124798
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Assalto/Pulo
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Assalto/Pulo
+  Guid:
+    Data1: -643575451
+    Data2: 1304860092
+    Data3: -1557963341
+    Data4: -1930327633
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-4279661558263277984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Urro/Urro
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Urro/Urro
+  Guid:
+    Data1: -99742165
+    Data2: 1323286355
+    Data3: 875984788
+    Data4: 1799001079
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-3882376017951206092
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Tiros do jogador/Tiro Pistola
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Tiros do jogador/Tiro Pistola
+  Guid:
+    Data1: 1229565226
+    Data2: 1114128253
+    Data3: -1369363057
+    Data4: 1252061066
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-3149795823343984225
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Assalto/Pisada
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Assalto/Pisada
+  Guid:
+    Data1: 1226557716
+    Data2: 1154124187
+    Data3: 1438314172
+    Data4: 1462478580
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-3052734528154032480
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bones/Entrando na terra
+  m_EditorClassIdentifier: 
+  Path: event:/Bones/Entrando na terra
+  Guid:
+    Data1: -715043952
+    Data2: 1154325530
+    Data3: -284135530
+    Data4: 712516039
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-2800675843888126273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: 
+  Path: Buzzlina(Busted)/Build/Desktop/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 638855197149008634
+  FileSizes:
+  - Name: Desktop
+    Value: 1340
+  Exists: 1
+--- !u!114 &-2713888741983602435
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/Pagina"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/Pagina"
+  Guid:
+    Data1: -495162600
+    Data2: 1241325654
+    Data3: -1677138553
+    Data4: 1051578043
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-2677776410071773801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Habilidades do jogador/H - Boosts/Boost velocidade
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Habilidades do jogador/H - Boosts/Boost velocidade
+  Guid:
+    Data1: -1435424244
+    Data2: 1281736155
+    Data3: 1918291632
+    Data4: -2102002980
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-2562062384777957403
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Habilidades do jogador/H - Boosts/Boost distancia
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Habilidades do jogador/H - Boosts/Boost distancia
+  Guid:
+    Data1: -1782491976
+    Data2: 1143567537
+    Data3: -558457692
+    Data4: -1093026876
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-2511428181588760479
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Habilidades do jogador/H- Suporte/Cura
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Habilidades do jogador/H- Suporte/Cura
+  Guid:
+    Data1: 1605683380
+    Data2: 1129737830
+    Data3: -652529514
+    Data4: -1495070801
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-2472335069598492876
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Supremos do jogador/Impacto da sucata
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Supremos do jogador/Impacto da sucata
+  Guid:
+    Data1: -771166292
+    Data2: 1312992370
+    Data3: -646063961
+    Data4: -24281480
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-2387274068859049943
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/Som de queda"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/Som de queda"
+  Guid:
+    Data1: -1386282114
+    Data2: 1106902728
+    Data3: -655998276
+    Data4: 1882938794
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-2161186724682129401
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/Musica Menu
+  m_EditorClassIdentifier: 
+  Path: event:/Music/Musica Menu
+  Guid:
+    Data1: -118017477
+    Data2: 1320634456
+    Data3: 515508625
+    Data4: 1894889754
+  Banks:
+  - {fileID: 9041943816435315375}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 106736
+--- !u!114 &-2148461946973473928
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bones/Dizzy2
+  m_EditorClassIdentifier: 
+  Path: event:/Bones/Dizzy2
+  Guid:
+    Data1: 1768564345
+    Data2: 1075950156
+    Data3: 1728835734
+    Data4: -1385694221
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 939
+--- !u!114 &-1954765033029272220
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/MusicaMorte
+  m_EditorClassIdentifier: 
+  Path: event:/Music/MusicaMorte
+  Guid:
+    Data1: -864607547
+    Data2: 1185128366
+    Data3: 907092906
+    Data4: -2768907
+  Banks:
+  - {fileID: 9041943816435315375}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 253041
+--- !u!114 &-1750953006014425961
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Assalto/Chifrada
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Assalto/Chifrada
+  Guid:
+    Data1: -1322912620
+    Data2: 1206467432
+    Data3: -1535181934
+    Data4: -1052178926
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-1582808468608938373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/ContagemDois"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/ContagemDois"
+  Guid:
+    Data1: 1409252988
+    Data2: 1303738833
+    Data3: 488654474
+    Data4: 1884820111
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-1456416485799832315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Assalto/Jogar pedra
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Assalto/Jogar pedra
+  Guid:
+    Data1: -1440029448
+    Data2: 1197867616
+    Data3: -169207913
+    Data4: 1840894743
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-1112091060723539633
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/Dano tr\xEAs"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/Dano tr\xEAs"
+  Guid:
+    Data1: 84348827
+    Data2: 1095915889
+    Data3: -1865235567
+    Data4: -1355870699
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-1036587989415738785
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Tiros do jogador/Escolhendo o rifle
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Tiros do jogador/Escolhendo o rifle
+  Guid:
+    Data1: -1939522791
+    Data2: 1156379681
+    Data3: 1054860472
+    Data4: 1807002010
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-639520306697551821
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/CapitulosEntrando
+  m_EditorClassIdentifier: 
+  Path: event:/UI/CapitulosEntrando
+  Guid:
+    Data1: -1475038124
+    Data2: 1340567841
+    Data3: 1548085907
+    Data4: 1382505376
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-579962153182380268
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Jogador/Supremos do jogador/Lan\xE7amento do foguete"
+  m_EditorClassIdentifier: 
+  Path: "event:/Jogador/Supremos do jogador/Lan\xE7amento do foguete"
+  Guid:
+    Data1: -1788751111
+    Data2: 1149765547
+    Data3: 942471091
+    Data4: -566301657
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-579601616477142435
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: 
+  Path: Buzzlina(Busted)/Build/Desktop/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 638855197149019881
+  FileSizes:
+  - Name: Desktop
+    Value: 5710
+  Exists: 1
+--- !u!114 &-209779939087303924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bones/Cuspe
+  m_EditorClassIdentifier: 
+  Path: event:/Bones/Cuspe
+  Guid:
+    Data1: -1194651263
+    Data2: 1205774207
+    Data3: -1548459856
+    Data4: 1336435174
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d32cf7c32a3ed8347bac48ef5ed56d82, type: 3}
+  m_Name: FMODStudioCache
+  m_EditorClassIdentifier: 
+  EditorBanks:
+  - {fileID: -579601616477142435}
+  - {fileID: -2800675843888126273}
+  - {fileID: 9041943816435315375}
+  - {fileID: 511693633914957176}
+  EditorEvents:
+  - {fileID: -5758354211180454841}
+  - {fileID: -4785481058836571483}
+  - {fileID: -2161186724682129401}
+  - {fileID: 3596618201414943397}
+  - {fileID: 7600072890283006385}
+  - {fileID: -6528586972660186180}
+  - {fileID: 4830183949021822048}
+  - {fileID: 9056259978637920575}
+  - {fileID: 7139857621320587139}
+  - {fileID: 8395300672955256775}
+  - {fileID: 4782379210441694681}
+  - {fileID: 2777791226258850448}
+  - {fileID: -2677776410071773801}
+  - {fileID: -7792480152416754627}
+  - {fileID: 1223309395926690078}
+  - {fileID: -3149795823343984225}
+  - {fileID: -1036587989415738785}
+  - {fileID: -8238142916703286436}
+  - {fileID: 9219944647803048035}
+  - {fileID: -3882376017951206092}
+  - {fileID: -7512490542450927769}
+  - {fileID: -5735820280184378188}
+  - {fileID: 4301193129293475737}
+  - {fileID: -8756642548925212615}
+  - {fileID: -8555148030936010059}
+  - {fileID: 2062549741776147659}
+  - {fileID: 4012191992076303732}
+  - {fileID: 1245312856971136334}
+  - {fileID: 6128038154225668084}
+  - {fileID: -4451932792803024416}
+  - {fileID: 874475913219407587}
+  - {fileID: -7296105840259236873}
+  - {fileID: 5602257891079471662}
+  - {fileID: -5249102907538563195}
+  - {fileID: -4308645834006124798}
+  - {fileID: 6202835819004614866}
+  - {fileID: 895978787853734451}
+  - {fileID: 1408034041303207869}
+  - {fileID: -2148461946973473928}
+  - {fileID: 4752533696801348469}
+  - {fileID: 1970254791250378112}
+  - {fileID: -8056849063309978411}
+  - {fileID: -2387274068859049943}
+  - {fileID: 8640611611685934374}
+  - {fileID: -209779939087303924}
+  - {fileID: 6547631755781072613}
+  - {fileID: 449445904307293847}
+  - {fileID: -3052734528154032480}
+  - {fileID: -1750953006014425961}
+  - {fileID: 1818600276030407594}
+  - {fileID: -6118194186240592421}
+  - {fileID: -1112091060723539633}
+  - {fileID: 4166278857049400950}
+  - {fileID: -6640102034613703401}
+  - {fileID: 5237285331551658078}
+  - {fileID: 8140461780971890623}
+  - {fileID: -2472335069598492876}
+  - {fileID: 4842830108141651703}
+  - {fileID: -2511428181588760479}
+  - {fileID: -2562062384777957403}
+  - {fileID: 5219414262324504984}
+  - {fileID: 1103614337683966824}
+  - {fileID: 1533556796201125197}
+  - {fileID: 614709885769946506}
+  - {fileID: 7347195963713351670}
+  - {fileID: -7614931488068252635}
+  - {fileID: -5831875675974670346}
+  - {fileID: 6959941445954810996}
+  - {fileID: -6909029529373650586}
+  - {fileID: -6775263216726099848}
+  - {fileID: 8569120998635174430}
+  - {fileID: 8963790634658947975}
+  - {fileID: 1813774274916017997}
+  - {fileID: -6958958793655563687}
+  - {fileID: -6061047094222541287}
+  - {fileID: 1293293385378043049}
+  - {fileID: 1371369316564289461}
+  - {fileID: -1456416485799832315}
+  - {fileID: -579962153182380268}
+  - {fileID: -7653667673444206328}
+  - {fileID: -4279661558263277984}
+  - {fileID: 4715379267839071509}
+  - {fileID: -5922668525479816488}
+  - {fileID: 2739992643641614695}
+  - {fileID: 695734152290576395}
+  - {fileID: 6560100199144950927}
+  - {fileID: 8348256035033020279}
+  - {fileID: -639520306697551821}
+  - {fileID: -7479900062846661131}
+  - {fileID: 9036187462660435207}
+  - {fileID: 8951146882930677362}
+  - {fileID: -1582808468608938373}
+  - {fileID: -2713888741983602435}
+  - {fileID: -5199218421421025496}
+  - {fileID: 1538505670756775251}
+  - {fileID: -6370287868815360406}
+  - {fileID: -7046867732518420976}
+  - {fileID: -1954765033029272220}
+  EditorParameters: []
+  MasterBanks:
+  - {fileID: -2800675843888126273}
+  StringsBanks:
+  - {fileID: -579601616477142435}
+  cacheTime: 638855197150415100
+  cacheVersion: 131619
+--- !u!114 &449445904307293847
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Urro/Laser
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Urro/Laser
+  Guid:
+    Data1: 1492589964
+    Data2: 1280300088
+    Data3: -166756212
+    Data4: 2086942128
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1943
+--- !u!114 &511693633914957176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SFX.bank
+  m_EditorClassIdentifier: 
+  Path: Buzzlina(Busted)/Build/Desktop/SFX.bank
+  Name: SFX
+  StudioPath: bank:/SFX
+  lastModified: 638855197150415100
+  FileSizes:
+  - Name: Desktop
+    Value: 1557984
+  Exists: 1
+--- !u!114 &614709885769946506
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Assalto/Impacto do Pulo
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Assalto/Impacto do Pulo
+  Guid:
+    Data1: -1325166140
+    Data2: 1312772223
+    Data3: -1234658684
+    Data4: 1483916489
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &695734152290576395
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/MouseOverPers
+  m_EditorClassIdentifier: 
+  Path: event:/UI/MouseOverPers
+  Guid:
+    Data1: -1530372118
+    Data2: 1240845760
+    Data3: -680352605
+    Data4: -677232114
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &874475913219407587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Urro/MeteoroImpacto
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Urro/MeteoroImpacto
+  Guid:
+    Data1: -1976330662
+    Data2: 1335768803
+    Data3: 1191368125
+    Data4: -1530975045
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &895978787853734451
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Habilidades do jogador/H - Dano/Boomerang Indo
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Habilidades do jogador/H - Dano/Boomerang Indo
+  Guid:
+    Data1: -1933356438
+    Data2: 1196613296
+    Data3: -1949720151
+    Data4: 24331801
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 4096
+--- !u!114 &1103614337683966824
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Tiros do jogador/Escolhendo a escopeta
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Tiros do jogador/Escolhendo a escopeta
+  Guid:
+    Data1: -400149318
+    Data2: 1334576394
+    Data3: -19961208
+    Data4: 1156112748
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &1223309395926690078
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Habilidades do jogador/H- Suporte/Parede quebrando
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Habilidades do jogador/H- Suporte/Parede quebrando
+  Guid:
+    Data1: 648346639
+    Data2: 1293852602
+    Data3: -2053101183
+    Data4: 1409372559
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &1245312856971136334
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Urro/MeteoroCaindo
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Urro/MeteoroCaindo
+  Guid:
+    Data1: 847576148
+    Data2: 1193139491
+    Data3: 1088758424
+    Data4: 1633814740
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &1293293385378043049
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Bullseye/Estado Assalto/Tirar pedra do ch\xE3o"
+  m_EditorClassIdentifier: 
+  Path: "event:/Bullseye/Estado Assalto/Tirar pedra do ch\xE3o"
+  Guid:
+    Data1: 1059749103
+    Data2: 1218704973
+    Data3: -1019320703
+    Data4: -957043429
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &1371369316564289461
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Urro/Saaqueadores/Saqueador Morrendo
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Urro/Saaqueadores/Saqueador Morrendo
+  Guid:
+    Data1: -442024464
+    Data2: 1109758520
+    Data3: 1373072786
+    Data4: -1975049862
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &1408034041303207869
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/Dano Dois"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/Dano Dois"
+  Guid:
+    Data1: -477829266
+    Data2: 1266281298
+    Data3: 1266194822
+    Data4: 355611321
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &1533556796201125197
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Recebendo escudo
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Recebendo escudo
+  Guid:
+    Data1: -1075304259
+    Data2: 1091922809
+    Data3: -1127834731
+    Data4: -65638273
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &1538505670756775251
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/Musica Quadrinhos
+  m_EditorClassIdentifier: 
+  Path: event:/Music/Musica Quadrinhos
+  Guid:
+    Data1: 340707533
+    Data2: 1334959952
+    Data3: 1789726353
+    Data4: 1829208626
+  Banks:
+  - {fileID: 9041943816435315375}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 181560
+--- !u!114 &1813774274916017997
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/Dano Um"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/Dano Um"
+  Guid:
+    Data1: -146048540
+    Data2: 1220429301
+    Data3: 876387231
+    Data4: 19829664
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &1818600276030407594
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Assalto/Impacto da pedra
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Assalto/Impacto da pedra
+  Guid:
+    Data1: 1145705365
+    Data2: 1081457370
+    Data3: 939884446
+    Data4: 1981836899
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &1970254791250378112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bones/Tiro unico da metralhadora Bones
+  m_EditorClassIdentifier: 
+  Path: event:/Bones/Tiro unico da metralhadora Bones
+  Guid:
+    Data1: 1836892025
+    Data2: 1276875277
+    Data3: -400018516
+    Data4: 298543079
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &2062549741776147659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Assalto/Dash
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Assalto/Dash
+  Guid:
+    Data1: 1055049294
+    Data2: 1082457356
+    Data3: -2136543305
+    Data4: -215154814
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1437
+--- !u!114 &2739992643641614695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/MouseClickPers
+  m_EditorClassIdentifier: 
+  Path: event:/UI/MouseClickPers
+  Guid:
+    Data1: -1647155264
+    Data2: 1209107197
+    Data3: -517602625
+    Data4: -445520048
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &2777791226258850448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Tiros do jogador/Escolhendo a pistola
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Tiros do jogador/Escolhendo a pistola
+  Guid:
+    Data1: 162298123
+    Data2: 1292720053
+    Data3: 1643158711
+    Data4: -197143467
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &3596618201414943397
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/Musica Juaj Menu 2
+  m_EditorClassIdentifier: 
+  Path: event:/Music/Musica Juaj Menu 2
+  Guid:
+    Data1: -1065608387
+    Data2: 1262791796
+    Data3: 147886782
+    Data4: 1239624206
+  Banks:
+  - {fileID: 9041943816435315375}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 51204
+--- !u!114 &4012191992076303732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Habilidades do jogador/H - Dano/Boomerang Hit
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Habilidades do jogador/H - Dano/Boomerang Hit
+  Guid:
+    Data1: 133745745
+    Data2: 1222236058
+    Data3: -1901460071
+    Data4: 7782103
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &4166278857049400950
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Supremos do jogador/Tiro do robo
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Supremos do jogador/Tiro do robo
+  Guid:
+    Data1: -444325727
+    Data2: 1290479852
+    Data3: -681746791
+    Data4: -245009373
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &4301193129293475737
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Jogador/Supremos do jogador/Tempestade El\xE9trica"
+  m_EditorClassIdentifier: 
+  Path: "event:/Jogador/Supremos do jogador/Tempestade El\xE9trica"
+  Guid:
+    Data1: -757787340
+    Data2: 1294956998
+    Data3: -379459160
+    Data4: 1246689604
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 5906
+--- !u!114 &4715379267839071509
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/MouseClick
+  m_EditorClassIdentifier: 
+  Path: event:/UI/MouseClick
+  Guid:
+    Data1: 671385468
+    Data2: 1164217245
+    Data3: -2094639209
+    Data4: -106327725
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &4752533696801348469
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Jogador/Supremos do jogador/Explos\xE3o do foguete"
+  m_EditorClassIdentifier: 
+  Path: "event:/Jogador/Supremos do jogador/Explos\xE3o do foguete"
+  Guid:
+    Data1: -406624903
+    Data2: 1300266237
+    Data3: 618260924
+    Data4: -1442101991
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &4782379210441694681
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bones/Bones Roar
+  m_EditorClassIdentifier: 
+  Path: event:/Bones/Bones Roar
+  Guid:
+    Data1: 1876675592
+    Data2: 1142024562
+    Data3: 1693525677
+    Data4: -1889170336
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &4830183949021822048
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/Musica Juaj Duel
+  m_EditorClassIdentifier: 
+  Path: event:/Music/Musica Juaj Duel
+  Guid:
+    Data1: -1806603103
+    Data2: 1324364088
+    Data3: -1822460536
+    Data4: 1909888474
+  Banks:
+  - {fileID: 9041943816435315375}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 64000
+--- !u!114 &4842830108141651703
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Tiros do jogador/Tiro rifle
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Tiros do jogador/Tiro rifle
+  Guid:
+    Data1: -606484050
+    Data2: 1215842917
+    Data3: 1119167389
+    Data4: -703310886
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &5219414262324504984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bones/Dizzy
+  m_EditorClassIdentifier: 
+  Path: event:/Bones/Dizzy
+  Guid:
+    Data1: -330334792
+    Data2: 1252098094
+    Data3: -2110303858
+    Data4: -1991345319
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &5237285331551658078
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Jogador/Habilidades do jogador/H - Dano/Bomba el\xE9trica"
+  m_EditorClassIdentifier: 
+  Path: "event:/Jogador/Habilidades do jogador/H - Dano/Bomba el\xE9trica"
+  Guid:
+    Data1: 827001511
+    Data2: 1191185676
+    Data3: -1074435162
+    Data4: -278430356
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &5602257891079471662
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/Dano cinco"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/Dano cinco"
+  Guid:
+    Data1: -2066366110
+    Data2: 1312543311
+    Data3: 112022430
+    Data4: 414021283
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &6128038154225668084
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/Dano quatro"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/Dano quatro"
+  Guid:
+    Data1: -1096295848
+    Data2: 1194469761
+    Data3: -1731891535
+    Data4: -631627370
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &6202835819004614866
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Habilidades do jogador/H- Suporte/Poste sendo colocado
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Habilidades do jogador/H- Suporte/Poste sendo colocado
+  Guid:
+    Data1: 1322487400
+    Data2: 1217494846
+    Data3: 980374184
+    Data4: 516271968
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &6547631755781072613
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Supremos do jogador/Calor de Matar
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Supremos do jogador/Calor de Matar
+  Guid:
+    Data1: 110967944
+    Data2: 1263872538
+    Data3: -1925334136
+    Data4: 106617819
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 4000
+--- !u!114 &6560100199144950927
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/MouseClickHab
+  m_EditorClassIdentifier: 
+  Path: event:/UI/MouseClickHab
+  Guid:
+    Data1: -912729790
+    Data2: 1111669148
+    Data3: -1247451002
+    Data4: 913111786
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &6959941445954810996
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bones/Throns
+  m_EditorClassIdentifier: 
+  Path: event:/Bones/Throns
+  Guid:
+    Data1: -1062434351
+    Data2: 1311498437
+    Data3: -281148495
+    Data4: -310647089
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &7139857621320587139
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bones/Terrremoto
+  m_EditorClassIdentifier: 
+  Path: event:/Bones/Terrremoto
+  Guid:
+    Data1: 519495680
+    Data2: 1098790979
+    Data3: 1776807076
+    Data4: -246566059
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &7347195963713351670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/Impacto da Medalha"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/Impacto da Medalha"
+  Guid:
+    Data1: 1539995333
+    Data2: 1219704069
+    Data3: 1309200830
+    Data4: 959608873
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &7600072890283006385
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/Musica Capitulo 1
+  m_EditorClassIdentifier: 
+  Path: event:/Music/Musica Capitulo 1
+  Guid:
+    Data1: -1600352176
+    Data2: 1222892130
+    Data3: -8954706
+    Data4: 565721774
+  Banks:
+  - {fileID: 9041943816435315375}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 69600
+--- !u!114 &8140461780971890623
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Supremos do jogador/Posicioinamento do robo
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Supremos do jogador/Posicioinamento do robo
+  Guid:
+    Data1: -865139287
+    Data2: 1115802695
+    Data3: -861754177
+    Data4: 276812064
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &8348256035033020279
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/MouseOverPersHab
+  m_EditorClassIdentifier: 
+  Path: event:/UI/MouseOverPersHab
+  Guid:
+    Data1: -1902036560
+    Data2: 1242776012
+    Data3: 1762177924
+    Data4: 1965533788
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &8395300672955256775
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Habilidades do jogador/H- Suporte/Parede sendo colocada
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Habilidades do jogador/H- Suporte/Parede sendo colocada
+  Guid:
+    Data1: 2094769160
+    Data2: 1130739316
+    Data3: -1929871719
+    Data4: 1012216079
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &8569120998635174430
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/DanoSeis"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/DanoSeis"
+  Guid:
+    Data1: -954875427
+    Data2: 1226373068
+    Data3: -365100924
+    Data4: -1778693224
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &8640611611685934374
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Jogador/Habilidades do jogador/H- Suporte/Parede tomando hit
+  m_EditorClassIdentifier: 
+  Path: event:/Jogador/Habilidades do jogador/H- Suporte/Parede tomando hit
+  Guid:
+    Data1: -1625525634
+    Data2: 1258422486
+    Data3: 1973939082
+    Data4: -1722600245
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &8951146882930677362
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/ContagemTres"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/ContagemTres"
+  Guid:
+    Data1: -145702319
+    Data2: 1323650555
+    Data3: 1090909323
+    Data4: 1305090440
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &8963790634658947975
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/Medal Spinning"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/Medal Spinning"
+  Guid:
+    Data1: 1254868963
+    Data2: 1076223680
+    Data3: -763156298
+    Data4: -228836775
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1950
+--- !u!114 &9036187462660435207
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Sons gen\xE9ricos/ContagemUm"
+  m_EditorClassIdentifier: 
+  Path: "event:/Sons gen\xE9ricos/ContagemUm"
+  Guid:
+    Data1: -381163449
+    Data2: 1231770805
+    Data3: 134862731
+    Data4: 450725244
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &9041943816435315375
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Music.bank
+  m_EditorClassIdentifier: 
+  Path: Buzzlina(Busted)/Build/Desktop/Music.bank
+  Name: Music
+  StudioPath: bank:/Music
+  lastModified: 638855197150209856
+  FileSizes:
+  - Name: Desktop
+    Value: 14634592
+  Exists: 1
+--- !u!114 &9056259978637920575
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/Musica Juaj Menu 1
+  m_EditorClassIdentifier: 
+  Path: event:/Music/Musica Juaj Menu 1
+  Guid:
+    Data1: 218992614
+    Data2: 1113532991
+    Data3: -1418859366
+    Data4: -1913295982
+  Banks:
+  - {fileID: 9041943816435315375}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 51204
+--- !u!114 &9219944647803048035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Bullseye/Estado Urro/Saaqueadores/Saqueadores andando
+  m_EditorClassIdentifier: 
+  Path: event:/Bullseye/Estado Urro/Saaqueadores/Saqueadores andando
+  Guid:
+    Data1: -572386006
+    Data2: 1074176695
+    Data3: -1597201506
+    Data4: 209390616
+  Banks:
+  - {fileID: 511693633914957176}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1845

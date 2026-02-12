@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="EventFolder" id="{221e7ca5-aa94-4fa0-926d-5797be071581}">
+		<property name="name">
+			<value>H - Boosts</value>
+		</property>
+		<relationship name="folder">
+			<destination>{5fb5a688-00f8-4933-8a06-c6934b35d5e5}</destination>
+		</relationship>
+	</object>
+</objects>

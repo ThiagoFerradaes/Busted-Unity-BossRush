@@ -1,0 +1,456 @@
+fileFormatVersion: 2
+guid: 18bf2e1c2a26c054d9775d2068f5a323
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: barras de vida do jogador e elementos diversos da UI de combate_0
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 943
+        width: 588
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73f71ae3c28e45540aa67978936c634b
+      internalID: 2075245798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barras de vida do jogador e elementos diversos da UI de combate_1
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 930
+        width: 133
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 733b6c5530c443840b0874aa83d20ded
+      internalID: 41633024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barras de vida do jogador e elementos diversos da UI de combate_2
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 986
+        width: 67
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a27eb2875765a04b8c6c531c7b4e655
+      internalID: -102841750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barras de vida do jogador e elementos diversos da UI de combate_5
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 720
+        width: 588
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3368009173d40d45ae064015d152339
+      internalID: 915573657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barras de vida do jogador e elementos diversos da UI de combate_6
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 711
+        width: 138
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee18ca5184a0c0049bf35f1105cd5bac
+      internalID: -282436957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barras de vida do jogador e elementos diversos da UI de combate_7
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 764
+        width: 67
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c06b62b5270a97408b5bdfcd8c5393e
+      internalID: 864425059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barras de vida do jogador e elementos diversos da UI de combate_10
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 498
+        width: 588
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0440004a138b94c4086fe6124f1e133d
+      internalID: 568842477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barras de vida do jogador e elementos diversos da UI de combate_11
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 502
+        width: 127
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66ff5eed5b97432409dc4b9d049ad123
+      internalID: -869688509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barras de vida do jogador e elementos diversos da UI de combate_12
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 542
+        width: 67
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d730be86dac4c8499e9834037147bb2
+      internalID: 337750488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barras de vida do jogador e elementos diversos da UI de combate_16
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 274
+        width: 593
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f6dbb56f84b5eb4c91f29f927dc2901
+      internalID: -448572992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barras de vida do jogador e elementos diversos da UI de combate_17
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 273
+        width: 83
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bde23192aeb2154c8b1cb1376bf2322
+      internalID: -410333352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barras de vida do jogador e elementos diversos da UI de combate_18
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 309
+        width: 187
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c21ceeb605b6f83488e9bac505a167b7
+      internalID: -1750790348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barras de vida do jogador e elementos diversos da UI de combate_20
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 37
+        width: 659
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bcd2c3c02ff2d742af7e5487d9984b6
+      internalID: -1936443760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: barras de vida do jogador e elementos diversos da UI de combate_21
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 57
+        width: 187
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 276772a6d480dbf44a5d68a085d2494a
+      internalID: -641253333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 3c1e3ebae0bc85b4ab6b48aecaa35579
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      barras de vida do jogador e elementos diversos da UI de combate_0: 2075245798
+      barras de vida do jogador e elementos diversos da UI de combate_1: 41633024
+      barras de vida do jogador e elementos diversos da UI de combate_10: 568842477
+      barras de vida do jogador e elementos diversos da UI de combate_11: -869688509
+      barras de vida do jogador e elementos diversos da UI de combate_12: 337750488
+      barras de vida do jogador e elementos diversos da UI de combate_13: 862773172
+      barras de vida do jogador e elementos diversos da UI de combate_14: -572515628
+      barras de vida do jogador e elementos diversos da UI de combate_15: -908881026
+      barras de vida do jogador e elementos diversos da UI de combate_16: -448572992
+      barras de vida do jogador e elementos diversos da UI de combate_17: -410333352
+      barras de vida do jogador e elementos diversos da UI de combate_18: -1750790348
+      barras de vida do jogador e elementos diversos da UI de combate_19: 2049482825
+      barras de vida do jogador e elementos diversos da UI de combate_2: -102841750
+      barras de vida do jogador e elementos diversos da UI de combate_20: -1936443760
+      barras de vida do jogador e elementos diversos da UI de combate_21: -641253333
+      barras de vida do jogador e elementos diversos da UI de combate_3: 2090929870
+      barras de vida do jogador e elementos diversos da UI de combate_4: -1068057250
+      barras de vida do jogador e elementos diversos da UI de combate_5: 915573657
+      barras de vida do jogador e elementos diversos da UI de combate_6: -282436957
+      barras de vida do jogador e elementos diversos da UI de combate_7: 864425059
+      barras de vida do jogador e elementos diversos da UI de combate_8: -1333852319
+      barras de vida do jogador e elementos diversos da UI de combate_9: -1853369880
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

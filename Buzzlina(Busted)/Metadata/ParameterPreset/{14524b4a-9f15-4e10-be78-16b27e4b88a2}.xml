@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{14524b4a-9f15-4e10-be78-16b27e4b88a2}">
+		<property name="name">
+			<value>TransicaoDeMusica</value>
+		</property>
+		<relationship name="folder">
+			<destination>{badb1625-d83c-4c7e-aba8-bcf2012c97d1}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{3efc3e6e-787b-4112-8e5c-ad19d5e4a2f0}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{3efc3e6e-787b-4112-8e5c-ad19d5e4a2f0}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

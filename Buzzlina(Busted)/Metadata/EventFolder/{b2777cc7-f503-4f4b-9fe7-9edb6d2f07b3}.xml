@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="EventFolder" id="{b2777cc7-f503-4f4b-9fe7-9edb6d2f07b3}">
+		<property name="name">
+			<value>H- Suporte</value>
+		</property>
+		<relationship name="folder">
+			<destination>{5fb5a688-00f8-4933-8a06-c6934b35d5e5}</destination>
+		</relationship>
+	</object>
+</objects>
